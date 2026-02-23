@@ -1,0 +1,231 @@
+<html lang="ar" dir="rtl">  
+<head>  
+    <meta charset="UTF-8" />  
+    <meta name="viewport" content="width=device-width, initial-scale=1" />  
+    <title>مطعم عزوز برجر</title>  
+    <style>  
+        body {  
+            font-family: 'Arial', sans-serif;  
+            background-color: #ffcc00;  
+            color: #a80000;  
+            margin: 0;  
+            padding: 20px;  
+        }  
+        header {  
+            text-align: center;  
+            margin-bottom: 30px;  
+        }  
+        header h1 {  
+            font-size: 2.5rem;  
+            margin: 0;  
+        }  
+        .menu-section {  
+            max-width: 900px;  
+            margin: 0 auto;  
+        }  
+        .menu-category {  
+            background: #fff;  
+            border-radius: 10px;  
+            padding: 15px;  
+            margin-bottom: 25px;  
+            box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);  
+        }  
+        .menu-category h2 {  
+            color: #d12727;  
+            margin-bottom: 15px;  
+        }  
+        .menu-item {  
+            display: flex;  
+            align-items: center;  
+            margin-bottom: 15px;  
+            border-bottom: 1px solid #eee;  
+            padding-bottom: 10px;  
+        }  
+        .menu-item:last-child {  
+            border-bottom: none;  
+        }  
+        .menu-item img {  
+            width: 100px;  
+            height: 100px;  
+            border-radius: 12px;  
+            margin-left: 20px;  
+            object-fit: cover;  
+        }  
+        .menu-item-details {  
+            flex: 1;  
+        }  
+        .menu-item-name {  
+            font-size: 1.4rem;  
+            font-weight: bold;  
+            margin: 0;  
+        }  
+        .menu-item-price {  
+            font-size: 1.2rem;  
+            font-weight: bold;  
+            color: #e65100;  
+            margin-left: 15px;  
+        }  
+        .menu-item-description {  
+            margin: 5px 0 0 0;  
+            color: #555;  
+        }  
+        footer {  
+            text-align: center;  
+            margin-top: 50px;  
+            font-size: 0.9rem;  
+            color: #7d0000;  
+        }  
+        .contact {  
+            margin-top: 5px;  
+        }  
+        .social-links a {  
+            margin: 0 10px;  
+            color: #a80000;  
+            text-decoration: none;  
+            font-weight: bold;  
+        }  
+    </style>  
+</head>  
+<body>  
+    <header>  
+        <h1>قائمة طعام عزوز برجر</h1>  
+    </header>  <div class="menu-section">  
+
+    <div class="menu-category">  
+        <h2>برجر</h2>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/MzQz7ZQ.jpg" alt="بيج عزوز"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">بيج عزوز <span class="menu-item-price">45</span></p>  
+                <p class="menu-item-description">شريحتين من لحم العجين المفروم والمشوي بالتوابل الخاصة مع شرائح الخضار والكثير من الجبنة بالإضافة لفرايز عزوز والصوص</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/3ipZ1Tq.jpg" alt="كلاسيك عزوز"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">كلاسيك عزوز <span class="menu-item-price">35</span></p>  
+                <p class="menu-item-description">شريحة من لحم العجل المفروم والمشوي بالتوابل الخاصة مع شرائح الخضار والكثير من الجبنة بالإضافة لفرايز عزوز والصوص</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/JA8CUvS.jpg" alt="بيزو باجيت"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">بيزو باجيت <span class="menu-item-price">35</span></p>  
+                <p class="menu-item-description">شريحتين من لحم العجل المفروم والمشوي بالتوابل الخاصة مع شرائح الخضار والكثير من الجبنة بالإضافة لفرايز عزوز والصوص</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/QCUpybJ.jpg" alt="ماكس شيدر"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">ماكس شيدر <span class="menu-item-price">37</span></p>  
+                <p class="menu-item-description">شريحة من لحم العجل المفروم والمشوي بالتوابل الخاصة والكثير من الجبنة شيدر بالإضافة لفرايز عزوز والصوص</p>  
+            </div>  
+        </div>  
+    </div>  
+
+    <div class="menu-category">  
+        <h2>دجاج وتشكن</h2>  
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/87IMhZA.jpg" alt="تشكن برجر"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">تشكن برجر <span class="menu-item-price">30</span></p>  
+                <p class="menu-item-description">شريحة من لحم الدجاج  المفروم والمشوي بالتوابل الخاصة، مع شرائح الخضار والكثير من الجبنة بالإضافة لفرايز عزوز والصوص</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/3aEvZ8r.jpg" alt="إيستن تشكن"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">إيستن تشكن <span class="menu-item-price">28</span></p>  
+                <p class="menu-item-description">شرائح ستيك صدر الدجاج المشوي بالتوابل الشرقية مع الصوص بالإضافة لفرايز وعزوز والصوص</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/jHmSzFh.jpg" alt="تشكن زنجر"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">تشكن زنجر <span class="menu-item-price">35</span></p>  
+                <p class="menu-item-description">قطع بروست الدجاج المقرمشة بالتوابل الخاصة مع الخضار بالإضافة لفرايز وعزوز والصوص</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/I1QCy1L.jpg" alt="بابا روتشي"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">بابا روتشي <span class="menu-item-price">32</span></p>  
+                <p class="menu-item-description">قطع بروست الدجاج المقرمشة بالتوابل الخاصة والكثيررر من الجبنة بالإضافة لفرايز عزوز والصوص</p>  
+            </div>  
+        </div>  
+    </div>  
+
+    <div class="menu-category">  
+        <h2>إضافات وسلطات</h2>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/rnMx5F7.jpg" alt="كيدز عزوز"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">كيدز عزوز <span class="menu-item-price">25</span></p>  
+                <p class="menu-item-description">شريحة من لحم العجل المشوي والمفروم بالتوابل الخاصة مع شرائح الخضار والكثيررر من الجبنة بالإضافة لفرايز عزوز وعلبة عصير</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/KyyXtiT.jpg" alt="شيزي"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">شيزي <span class="menu-item-price">25</span></p>  
+                <p class="menu-item-description">مكعبات الخبز المحمص مع اللحم المفروم بالتوابل السحرية غااارقة في الجبن</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/WX1lCjO.jpg" alt="تشنكن فنجرز"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">تشنكن فنجرز <span class="menu-item-price">24</span></p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/JjOQzM6.jpg" alt="سلطة سيزر"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">سلطة سيزر <span class="menu-item-price">26</span></p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/6KtqBhp.jpg" alt="فرايز عزوز"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">فرايز عزوز <span class="menu-item-price">5</span></p>  
+                <p class="menu-item-description">أصابع البطاطس المقلية والمقرمشة مع توابل عزوز الساحرة</p>  
+            </div>  
+        </div>  
+
+        <div class="menu-item">  
+            <img src="https://i.imgur.com/DyXA5vV.jpg" alt="صوصات"/>  
+            <div class="menu-item-details">  
+                <p class="menu-item-name">زيزو صوص <span class="menu-item-price">5</span></p>  
+                <p class="menu-item-name">مايو صوص <span class="menu-item-price">5</span></p>  
+                <p class="menu-item-name">زيزو صوص <span class="menu-item-price">5</span></p>  
+            </div>  
+        </div>  
+    </div>  
+
+</div>  
+
+<footer>  
+    <p>للطلبات الخارجية:650 5050 059</p>  
+    <p class="contact">  
+        تابعونا على:   
+        <span class="social-links">  
+            <a href="https://instagram.com/azoz_burger" target="_blank">انستجرام</a> |  
+            <a href="https://facebook.com/azoz_burger" target="_blank">فيسبوك</a> |  
+            <a href="https://tiktok.com/@azoz_burger" target="_blank">تيك توك</a>  
+        </span>  
+    </p>  
+</footer>
+
+</body>  
+</html>   
